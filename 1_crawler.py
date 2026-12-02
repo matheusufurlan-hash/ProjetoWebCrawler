@@ -1,12 +1,3 @@
-# ============================================================
-# 1) CRAWLER — percorre as páginas de busca do AliExpress
-# ============================================================
-# Ideia (igual à aula): uma FILA de páginas para visitar e um conjunto
-# de páginas já VISITADAS. Em cada página:
-#   a) agenda a próxima página da mesma busca (paginação);
-#   b) descobre novas buscas pelos links de "buscas relacionadas".
-# Cada página baixada é salva em dados/paginas/ para o scraping.
-
 import gzip
 import os
 import random

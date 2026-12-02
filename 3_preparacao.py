@@ -1,15 +1,3 @@
-# ============================================================
-# 3) PREPARAÇÃO DOS DADOS com Pandas
-# ============================================================
-# produtos_brutos.csv  ->  produtos_tratados.csv
-#   1. inspeção inicial
-#   2. texto -> número  ("R$ 1.234,56" -> 1234.56 ; "3K+ vendido(s)" -> 3000)
-#   3. valores ausentes
-#   4. remover duplicados (o mesmo produto aparece em várias buscas)
-#   5. manter só fones sem fio (tirar acessórios e fones com fio)
-#   6. remover preços muito fora do padrão (outliers)
-#   7. criar as variáveis que o modelo vai usar
-
 import re
 import unicodedata
 

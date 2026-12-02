@@ -1,11 +1,3 @@
-# ============================================================
-# 4) ALGORITMO — Regressão Linear para explicar o PREÇO dos fones
-# ============================================================
-# Alvo: log(preço). Usamos o log porque o preço é muito desigual (muitos
-# fones baratos e poucos caros) e porque assim cada coeficiente vira um
-# efeito em %:   efeito = (e^coeficiente - 1) * 100
-#   ex.: coeficiente 0,30 -> "+35% no preço, mantendo o resto igual".
-
 import os
 
 import matplotlib.pyplot as plt

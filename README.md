@@ -1,5 +1,10 @@
 # Quanto vale um fone sem fio no AliExpress?
 
+## OBS!!!
+## As 80 páginas HTML coletadas (10 MB) não foram incluídas por tamanho; estão no
+## repositório do GitHub: https://github.com/matheusufurlan-hash/ProjetoWebCrawler"
+
+
 **Trabalho final — Ciência de Dados (Coleta de Dados na Web)**
 Grupo: Matheus Ubinha Furlan,  Joao Davi de Oliveira Cunha
 
@@ -150,3 +155,5 @@ preço só com o que aparece no anúncio.
   caro, e não o contrário.
 - Faltam informações como qualidade real, bateria e reputação da loja, o que explica parte
   dos ~40% que o modelo não acerta.
+
+

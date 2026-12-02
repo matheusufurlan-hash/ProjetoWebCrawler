@@ -1,13 +1,3 @@
-# ============================================================
-# 2) SCRAPING — transforma as páginas salvas em uma tabela
-# ============================================================
-# No AliExpress o HTML traz só uns 10 dos 60 produtos como elementos;
-# os outros o JavaScript desenha a partir de um JSON que vem DENTRO da
-# página, num <script>. Por isso:
-#   1. o BeautifulSoup acha o <script> que tem os dados;
-#   2. o módulo json lê a lista de produtos ("itemList").
-# Saída: dados/produtos_brutos.csv (valores como TEXTO, do jeito do site).
-
 import glob
 import gzip
 import json
